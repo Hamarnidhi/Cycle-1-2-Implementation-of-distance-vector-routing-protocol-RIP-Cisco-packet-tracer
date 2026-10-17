@@ -46,7 +46,7 @@ To connect computers in multiple networks using Distance Vector Routing Protocol
 *(Insert diagram or screenshot from Packet Tracer)*
 
 ---
-<img width="1082" height="423" alt="image" src="https://github.com/user-attachments/assets/c87b4e16-a5ab-4f20-acba-4140468d3b4d" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9aedbff1-e22c-454e-83eb-5a7fbdc7578d" />
 
 ## 🧭 PROCEDURE
 
